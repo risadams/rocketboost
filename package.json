@@ -25,7 +25,7 @@
   "homepage": "https://builtforyou.com/",
   "devDependencies": {
     "@babel/core": "7.11.1",
-    "@babel/cli": "7.10.5",
+    "@babel/cli": "7.29.7",
     "@babel/preset-env": "7.11.0",
     "jshint": "^2.12.0"
   }
